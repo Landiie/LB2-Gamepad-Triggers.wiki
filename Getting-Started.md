@@ -1,0 +1,13 @@
+## Prerequisites
+**This requires Lioranboard version "2022.3.0 CE" or higher to work!** Download Lioranboard 2 [here](https://github.com/LioranBoard/LioranBoard-2-Official/releases/)
+
+**The transmitter must be connected at ALL times**
+
+## Installation
+
+1. Download the .zip from my Ko-Fi shop here: [LB2 Gamepad Triggers](https://ko-fi.com/s/02b11c8212).
+2. Extract the .zip to `(Lioranboard Installation)\transmitter\extensions` (Recommended, not required)
+3. Install the .LB2 file via the left hand side menu of the receiver, and clicking the transmitter button, then clicking "Install an Extension". 
+
+Done!
+
