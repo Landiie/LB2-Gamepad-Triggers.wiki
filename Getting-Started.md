@@ -7,7 +7,7 @@
 
 1. Download the .zip from my Ko-Fi shop here: [LB2 Gamepad Triggers](https://ko-fi.com/s/02b11c8212).
 2. Extract the .zip to `(Lioranboard Installation)\transmitter\extensions` (Recommended, not required)
-3. Install the .LB2 file via the left hand side menu of the receiver, and clicking the transmitter button, then clicking "Install an Extension". 
+3. Install the .LB2 file from the extracted folder via the left hand side menu of the receiver, and clicking the transmitter button, then clicking "Install an Extension". 
 
 Done!
 
