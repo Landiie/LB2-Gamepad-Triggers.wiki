@@ -13,10 +13,18 @@ Done!
 
 ## Transmitter And You™
 
-The Transmitter is an integral part of this extension, and in order to use it properly, you need to familiarize yourself with the transmitter's interface.
+The Transmitter is an integral part of this extension, and in order to use it properly, you need to familiarize yourself with the transmitter's interface. **This works best with chrome, you should already have your transmitter docked in OBS, which uses chromium. Firefox, and other browsers have issues.**
 
 ![gamepad triggers transmitter](https://i.imgur.com/nUpuwXF.png)
 
 Above it tells you the name of the extension, author, my socials, and version. If an update is available, a big yellow banner will appear telling you to update. Please make sure to click that when you see it. More info at the [Updating]() section!
+
+Below that is a massive table of analog sticks, and buttons that are associated to your controller on connection. It also displays the name of your controller. These are dynamically generated [Extension Triggers]() for use in the Lioranboard Receiver.
+
+The very bottom has links to support me, which i highly recommend so i can keep making awesome extensions for you lovely people 💚
+
+there is also a special thanks accordion drop down for beta testers and supporters!
+
+
 
 
