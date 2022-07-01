@@ -5,6 +5,7 @@
   * [Installation](https://github.com/Landiie/LB2-Gamepad-Triggers/wiki#installation)
   * [Transmitter And You™](https://github.com/Landiie/LB2-Gamepad-Triggers/wiki#transmitter-and-you)
 ### Updating
+  * []
 
 ### Help Desk
   * FAQ 
