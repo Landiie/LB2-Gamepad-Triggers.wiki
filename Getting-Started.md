@@ -13,5 +13,7 @@
 
 The Transmitter is an integral part of this extension, and in order to use it properly, you need to familiarize yourself with the transmitter's interface.
 
+![gamepad triggers transmitter](https://i.imgur.com/nUpuwXF.png)
+
 Done!
 
