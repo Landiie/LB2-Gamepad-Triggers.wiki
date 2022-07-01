@@ -1,3 +1,5 @@
+# Getting Started
+
 ## Prerequisites
 **This requires Lioranboard version "2022.3.0 CE" or higher to work!** Download Lioranboard 2 [here](https://github.com/LioranBoard/LioranBoard-2-Official/releases/)
 
