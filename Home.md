@@ -1,11 +1,11 @@
 # Getting Started
 
-## Prerequisites
+### Prerequisites
 **This requires Lioranboard version "2022.3.0 CE" or higher to work!** Download Lioranboard 2 [here](https://github.com/LioranBoard/LioranBoard-2-Official/releases/)
 
 **The transmitter must be connected at ALL times**
 
-## Installation
+### Installation
 
 1. Download the .zip from my Ko-Fi shop here: [LB2 Gamepad Triggers](https://ko-fi.com/s/02b11c8212).
 2. Extract the .zip to `(Lioranboard Installation)\transmitter\extensions` (Recommended, not required)
@@ -13,7 +13,7 @@
 
 Done!
 
-## Transmitter And You™
+### Transmitter And You™
 
 The Transmitter is an integral part of this extension, and in order to use it properly, you need to familiarize yourself with the transmitter's interface. **This works best with chrome, you should already have your transmitter docked in OBS, which uses chromium. Firefox, and other browsers have issues.**
 
