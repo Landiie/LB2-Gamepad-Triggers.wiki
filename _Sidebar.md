@@ -1,7 +1,7 @@
 ## **LB2 Gamepad Triggers**
 
 ### Getting Started
-  * Prerequisites
+  * [Prerequisites](https://github.com/Landiie/LB2-Gamepad-Triggers/wiki/)Getting-Started#prerequisites
   * Installation
   * Transmitter And You™
 ### Updating
