@@ -12,7 +12,7 @@
   * Support
 ## **Docs**
 ### **Extension Triggers**
-* [How to get your Gamepad's Unqiue Extension Triggers](https://github.com/Landiie/LB2-foobar2000-Control/wiki/Playlist-Commands#get-playlists)
+* [How to get your Gamepad's Unqiue Extension Triggers](https://github.com/Landiie/LB2-Gamepad-Triggers/wiki/Extension-Triggers#how-to-get-your-gamepads-unique-extension-triggers)
 * [Extension Trigger Types & Pull Data](https://github.com/Landiie/LB2-foobar2000-Control/wiki/Playlist-Commands#add-playlist)
   * [Controller]()
   * [Buttons]()
