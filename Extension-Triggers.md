@@ -85,3 +85,15 @@ the "END" action fires whenever the analog stick's value returns to zero. If "EN
 Example extension trigger: `GAMEPAD LEFT_ANALOG_STICK END` fires the LB button when the left analog stick returns to it's dormant position, not being used.
 
 ![example press](https://i.imgur.com/zYFclv1.png)
+
+### Analog Stick Trigger Pull Data
+the "START", "END", and "CHANGE" extension trigger actions, when applied to your extension trigger, send over an object of data every time its fired. to access this data, put a `Trigger Pull Data` command in your LB button. This will retrieve the object. If you leave the `Pull Value` section empty, all of this data will be returned in an object to the Lioranboard Receiver. otherwise, you only get the one value you specify.
+
+|Object Key| Type | Description |
+|---|---|---|
+|name| __string__ | A string containing the name of the analog stick|
+|angle|__Object__| An Object returning `degrees`, and `radians` as numbers.
+|position| __Object__ | An Object returning `x` position, and `y` position of the analog stick as numbers.|
+|time| __number__ | A `DOMHighResTimeStamp` representing when the analog stick was updated in accordance to connection time|
+|controllerIndex| __number__ | The analog stick's controller index. Multiple controllers are not supported at the moment.|
+|trigger_type| __number__ | The number of the trigger type that gets returned.|
