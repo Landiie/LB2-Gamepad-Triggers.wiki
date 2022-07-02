@@ -13,7 +13,7 @@
 ## **Docs**
 ### **Extension Triggers**
 * [How to get your Gamepad's Unqiue Extension Triggers](https://github.com/Landiie/LB2-Gamepad-Triggers/wiki/Extension-Triggers#how-to-get-your-gamepads-unique-extension-triggers)
-* [Extension Trigger Types & Pull Data](https://github.com/Landiie/LB2-foobar2000-Control/wiki/Playlist-Commands#add-playlist)
-  * [Controller]()
-  * [Buttons]()
-  * [Analog Sticks]()
+* [Extension Trigger Types & Pull Data](https://github.com/Landiie/LB2-Gamepad-Triggers/wiki/Extension-Triggers#extension-trigger-types--pull-data)
+  * [Controller](https://github.com/Landiie/LB2-Gamepad-Triggers/wiki/Extension-Triggers#controller)
+  * [Buttons](https://github.com/Landiie/LB2-Gamepad-Triggers/wiki/Extension-Triggers#buttons)
+  * [Analog Sticks](https://github.com/Landiie/LB2-Gamepad-Triggers/wiki/Extension-Triggers#analog-sticks)
