@@ -5,6 +5,8 @@
 
 **The transmitter must be connected at ALL times**
 
+**Transmitter MUST be docked in OBS**
+
 ### Installation
 
 1. Download the .LB2 file from my Ko-Fi shop here: [LB2 Gamepad Triggers](https://ko-fi.com/s/02b11c8212).
